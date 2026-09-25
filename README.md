@@ -15,9 +15,6 @@ Welcome to the **FamilyPlates** documentation repository. FamilyPlates is a self
 | [🍳 Recipes & Pantry Management](recipes-and-pantry) | Recipe scraper, ingredient aisle categorization, and the Pantry Shield grocery list. |
 | [🏗️ System Architecture](architecture) | Technical stack, data models, Solid Queue workers, and security model. |
 | [🧭 Editions](editions) | The self-hosted appliance and the hosted service: what each includes and how the code is split. |
-| [🚢 Deploying the hosted service](deploying) | Kamal setup, deploys, rollback and backups for the hosted service. |
-| [💳 Stripe Billing](stripe-billing) | Keys, webhook events, promotions, and managing a household's billing. |
-| [🛠️ Operator Console](operator-console) | Operator accounts and roles, and the console's operating rules. |
 
 ---
 
